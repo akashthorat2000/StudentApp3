@@ -1,0 +1,100 @@
+/* Animated Background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(120deg, #a1c4fd, #c2e9fb);
+    background-size: 300% 300%;
+    animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Form & Cards */
+.card, .table-card {
+    width: 450px;
+    background: rgba(255,255,255,0.30);
+    padding: 30px;
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Table card is bigger */
+.table-card {
+    width: 900px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: rgba(255,255,255,0.75);
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+/* Buttons */
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #007bff;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+input[type="submit"]:hover {
+    background: #0056b3;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #007bff;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    background: rgba(255,255,255,0.8);
+    padding: 10px;
+}
+
+/* Delete & Update Buttons */
+a.btn {
+    padding: 6px 15px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+.delete { background: #e60000; }
+.update { background: #009900; }
+
+a.btn:hover { opacity: 0.8; }
