@@ -1,0 +1,61 @@
+@charset "UTF-8";
+
+/* Background */
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Card Box */
+.card {
+    width: 420px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Input Labels */
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Inputs */
+input[type=text], select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Radio & Checkbox */
+input[type=radio], input[type=checkbox] {
+    margin-right: 6px;
+}
+
+/* Submit Button */
+input[type=submit] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type=submit]:hover {
+    background: #357abd;
+}
+
